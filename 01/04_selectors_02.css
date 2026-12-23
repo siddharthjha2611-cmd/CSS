@@ -1,0 +1,36 @@
+/* Id based selection */
+#exercise-heading{
+    background-color: rgb(0, 93, 174);
+    font-family: "Smooch Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+}
+#triceps{
+    font-family: sans-serif;
+    font-size: xx-large
+}
+/* Class based selection */
+.diet{
+    background-color: rgb(247, 126, 205)
+}
+/* Groupd based selection */
+#paneer, .tofu{
+    background-color: rgba(0, 0, 0, 0.3)
+}
+#main-heading{
+    font-size: 40px;
+    background-color: rgb(208, 105, 9)
+}
+.non-veg{
+    font-size: 20px;
+}
+.non{
+    font-size: 0.5em; /* em mtlb apni parent k size ka x guna*/    
+}
+html{
+    font-size: 40px; 
+}
+.non{
+    font-size: 2rem; /* rem mtlb root ka joki html hai uske x guna*/    
+}
