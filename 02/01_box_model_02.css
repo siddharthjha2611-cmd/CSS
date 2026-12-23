@@ -1,0 +1,36 @@
+/* content<padding<border<margin */
+h1{
+    background-color: rgba(245, 192, 94, 0.673);
+    padding: 10px 20px 30px 40px;  /* top right bottom left*/
+    /* padding: 10 px 20px  top&bottom left&right*/
+    height: 45px;
+    width: 260px;
+    margin: 20px;
+    border-width: 4px;
+    border-color: black;
+    border-style: double; 
+    margin-left: 590px;   
+}
+.name{
+    width: 150px;
+    background-color: rgba(118, 200, 255, 0.486); /*content - jisme box k andr maal bhara h */
+    padding: 20px; /* padding - har trf se distance badh jayegi. hamesha border k andar lgegi */
+    border: 2px;
+    border-color: black;
+    border-style: solid;
+    margin-left: 630px; /* margin - sbko dabbe samet distance le ayga*/   
+    border-radius: 15px;
+}
+.clg{
+    background-color: pink;
+    /* aise krenge to bhi charo side aeyga border */
+    /* border-top: 40px;
+    border-bottom: 40px;
+    border-style: solid; */
+    border-top: 10px solid black;
+    border-bottom: 5px dotted grey;
+    padding-left: 660px;
+}
+.jha{
+    background-color: rgba(111, 255, 111, 0.608);
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Block VS Inline Element</title>
+    <style>
+        h1{
+            display: inline; /* h1 now converted to inline*/
+            background-color: pink;
+            margin-left: 630px;
+        }
+        table{
+            margin-left: 400px;
+            margin-top: 20px;
+        }
+        .black{
+            background-color: rgba(0, 0, 0, 0.344);
+            margin: 10px;
+        }
+    </style>
+</head>
+    <!-- inline-block element- vo jo dono k jese behave kre. eg: agar koi element k baju , space h to inline nature dikhake baju m sey ho jayenge dono element and height aur width ki respect bhi krenge.cdc -->
+    <h1>Block VS Inline</h1>
+<body>
+    <table>
+        <tr class = "black">
+            <td>S No.</td>
+            <td>Block Level Element</td>
+            <td>Inline Element</td>
+        </tr>
+        <tr>
+            <td>1.</th>
+            <td>Occupies 100% width of the screen.</th>
+            <td>Occupies only that much space that is given to its content.</th>
+        </tr>
+        <tr class = "black">
+            <td>2.</th>
+            <td>Always starts new line.</th>
+            <td>Not starts with a new line.</th>
+        </tr>
+        <tr>
+            <td>3.</th>
+            <td>Can do padding and margin from all four sides.</th>
+            <td>Only left and right side margin and padding is allowed.</th>
+        </tr>
+    </table>
+</body>
+</html>
