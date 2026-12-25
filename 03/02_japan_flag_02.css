@@ -1,0 +1,15 @@
+#bg{
+    width: 576px;
+    height: 324px;
+    background-color: white;
+}
+
+#circle{
+    background-color: red;
+    height: 120px;
+    width: 120px;
+    position: relative;
+    top: 100px;
+    left: 240px;
+    border-radius: 100px;
+}

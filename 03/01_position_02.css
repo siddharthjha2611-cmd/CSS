@@ -1,0 +1,25 @@
+h1{
+    position: fixed; /*original position k relative change hoyega*/
+    left: 650px;
+    top: -10px;
+}
+.inline{
+    position: relative;
+    left: 350px;
+    top: 10px;
+    margin-bottom: 40px
+}
+.block{
+    position: relative;
+    left: 950px;
+    bottom: 33px;
+    margin-bottom: 40px
+}
+#para1{
+    position: relative;
+    bottom: 40px;
+}
+.write{
+    background-color: rgba(120, 176, 255, 0.768);
+    
+}

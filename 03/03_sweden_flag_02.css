@@ -1,0 +1,33 @@
+#bg{
+    width: 576px;
+    height: 324px;
+    background-color: yellow;
+}
+#square1{
+    background-color: rgb(15, 15, 249);
+    height: 140px;
+    width: 140px;
+}
+#square2{
+    background-color: rgb(15, 15, 249);
+    height: 140px;
+    width: 140px;
+    position: relative;
+    top: 44px;
+}
+#rec1{
+    background-color: rgb(15, 15, 249);
+    height: 140px;
+    width: 391px;
+    position: relative;
+    left: 185px;
+    bottom: 280px;
+}
+#rec2{
+    background-color: rgb(15, 15, 249);
+    height: 140px;
+    width: 391px;
+    position: relative;
+    left: 185px;
+    top: -235px;
+}
