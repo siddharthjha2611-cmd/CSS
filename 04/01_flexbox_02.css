@@ -1,0 +1,89 @@
+.container{
+    height: 500px;
+    background-color: antiquewhite;
+    display: flex; /*ye parent m lgta h aur apne sare children element ko flex bna deta h aur ek row m arrage kr deta h depending of the flex-direction*/
+    /* flex direction by default row rhti h */
+    /* main axis horizontal cross axis vertical aur flex-direction column mein ulta hoga*/
+    justify-content: center; /* justify content - always works on main axis*/
+    align-items: center; /*align items - always works on cross axis */
+    /* flex-wrap: wrap; dimension change krne pr neehce aa jayenge elements apne aap */
+}
+.box{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+}
+.first{
+    background-color: aqua;
+    flex-basis: 400px; /*ye main axis k line m length ko change kr deta h irrespective of tumne height ya wodth kitni di hui h*/
+}
+.second{
+    background-color: blueviolet;
+    flex-grow: 2; /* bache hue khali space ka itna part second ko dediya aur 5 part third ko*/
+    align-self: flex-start;
+}
+.third{
+    background-color: cadetblue;
+    flex-grow: 5;
+    flex-shrink: 6; /* ye bakiyon se 6x guna tez shrink hoga dimensions change hone pr*/
+    align-self: flex-end;
+}
+.fourth{
+    background-color: coral
+}
+.graph-bg{
+    height: 1000px;
+    background-color: white;
+}
+.head{
+    display: flex;
+    justify-content: center;
+}
+#row{
+    position: relative;
+    left: 250px;
+    top:20px;
+}
+#column{
+    position: relative;
+    left: 1050px;
+    top: -20px;
+}
+#hor1{
+    background-color: pink;
+    position: relative;
+    left: 50px;
+    width: 100px;
+}
+.line1{
+    background-color: black;
+    position: relative;
+    left: 100px;
+    top: 300px;
+    width: 500px;
+    height: 1px;
+}
+.line2{
+    background-color: black;
+    position: relative;
+    left: 900px;
+    top: 280px;
+    width: 500px;
+    height: 1px;
+}
+.line3{
+    background-color: black;
+    position: relative;
+    left: 1150px;
+    top: px;
+    width: 1px;
+    height: 500px;
+}
+.line4{
+    background-color: black;
+    position: relative;
+    left: 350px;
+    top: -530px;
+    width: 1px;
+    height: 500px;
+}
